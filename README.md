@@ -7,14 +7,14 @@
 CompoSe 是一款面向 macOS 的轻量图片与视频画布编辑器。它可以把多张图片、视频和
 文字组合到同一画布，按组预览并导出。独立的剪辑工作区还可以修剪、分割、补时和导出视频素材。
 
-> **v0.11.0 Public Beta** 现已开放下载。这是未经过 Apple Developer ID
+> **v0.11.1 Public Beta** 现已开放下载。这是未经过 Apple Developer ID
 > 验证和公证的测试版本。
 
 ## 下载与安装
 
 - 系统要求：Apple Silicon Mac，macOS 14 或更高版本。
-- 从 [v0.11.0 Public Beta](https://github.com/falloutxy/CompoSe-Releases/releases/tag/v0.11.0)
-  下载 `CompoSe-0.11.0-Apple-Silicon.dmg`。
+- 从 [v0.11.1 Public Beta](https://github.com/falloutxy/CompoSe-Releases/releases/tag/v0.11.1)
+  下载 `CompoSe-0.11.1-Apple-Silicon.dmg`。
 - 打开 DMG，把 CompoSe 拖到 Applications，然后从“应用程序”启动。
 - 首次启动时，macOS 会提示无法验证开发者。尝试打开一次后，进入“系统设置 →
   隐私与安全性”，找到 CompoSe 并点击“仍要打开”。确认后即可正常启动。
@@ -22,7 +22,7 @@ CompoSe 是一款面向 macOS 的轻量图片与视频画布编辑器。它可�
 - 每个版本同时提供 SHA-256 文件，可用以下命令校验：
 
   ```bash
-  shasum -a 256 -c CompoSe-0.11.0-Apple-Silicon.dmg.sha256
+  shasum -a 256 -c CompoSe-0.11.1-Apple-Silicon.dmg.sha256
   ```
 
 ## 主要功能
@@ -56,14 +56,14 @@ CompoSe is a lightweight macOS canvas editor for arranging images, videos, and
 text in one composition. It supports grouped playback and canvas export. A
 separate editing workspace lets you trim, split, pad, and export video clips.
 
-> **v0.11.0 Public Beta** is now available. This test build does not have Apple
+> **v0.11.1 Public Beta** is now available. This test build does not have Apple
 > Developer ID verification or notarization.
 
 ### Download and install
 
 - Requirements: Apple Silicon Mac with macOS 14 or later.
-- Download `CompoSe-0.11.0-Apple-Silicon.dmg` from
-  [v0.11.0 Public Beta](https://github.com/falloutxy/CompoSe-Releases/releases/tag/v0.11.0).
+- Download `CompoSe-0.11.1-Apple-Silicon.dmg` from
+  [v0.11.1 Public Beta](https://github.com/falloutxy/CompoSe-Releases/releases/tag/v0.11.1).
 - Open the DMG, drag CompoSe to Applications, and launch it from Applications.
 - On first launch, macOS will report that the developer cannot be verified.
   After trying to open the app once, open System Settings → Privacy & Security,
@@ -73,7 +73,7 @@ separate editing workspace lets you trim, split, pad, and export video clips.
 - Verify the accompanying checksum with:
 
   ```bash
-  shasum -a 256 -c CompoSe-0.11.0-Apple-Silicon.dmg.sha256
+  shasum -a 256 -c CompoSe-0.11.1-Apple-Silicon.dmg.sha256
   ```
 
 ### Highlights
